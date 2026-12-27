@@ -6,12 +6,18 @@ A minimalist, distraction-free dark-blue gradient wallpaper collection featuring
 
 | File | Target Display | Resolution | Variant |
 | :--- | :--- | :--- | :--- |
+| `wallpaper/ultrawide_21x9/focus_ultrawide_3440x1440.png` | Ultrawide Desktop (UWQHD) | 3440 × 1440 | Centered `focus.` text |
 | `wallpaper/ultrawide_21x9/focus_ultrawide_3440x1440.jpeg` | Ultrawide Desktop (UWQHD) | 3440 × 1440 | Centered `focus.` text |
+| `wallpaper/desktop_16x9/focus_hd_1920x1080.png` | Standard Desktop (Full HD) | 1920 × 1080 | Centered `focus.` text |
 | `wallpaper/desktop_16x9/focus_hd_1920x1080.jpeg` | Standard Desktop (Full HD) | 1920 × 1080 | Centered `focus.` text |
 | `wallpaper/mobile/focus_mobile_1920x2856.jpeg` | Mobile (Portrait) | 1920 × 2856 | Centered `focus.` text |
+| `wallpaper/mobile/focus_mobile_1280x2856.png` | Mobile (Portrait) | 1280 × 2856 | Centered `focus.` text |
 | `wallpaper/mobile/focus_mobile_1280x2856.jpeg` | Mobile (Portrait) | 1280 × 2856 | Centered `focus.` text |
 | `wallpaper/mobile/focus-clean_mobile_1920x2856.jpeg` | Mobile (Portrait) | 1920 × 2856 | No text (gradient only) |
+| `wallpaper/mobile/focus-clean_mobile_1280x2856.png` | Mobile (Portrait) | 1280 × 2856 | No text (gradient only) |
 | `wallpaper/mobile/focus-clean_mobile_1280x2856.jpeg` | Mobile (Portrait) | 1280 × 2856 | No text (gradient only) |
+
+The PNG versions are lossless and provide the highest-quality copies. JPEG versions are smaller and suitable for applications that prefer compressed images.
 
 ## Usage
 
